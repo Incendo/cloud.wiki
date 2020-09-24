@@ -1,1 +1,1 @@
-cloud command executor &amp; framework &copy; Alexander Söderberg 2020
+cloud command executor &amp; framework - &copy; Alexander Söderberg 2020
