@@ -13,6 +13,7 @@
 - [enums](./Argument-Enum)
 
 ## extra
+- [Exception Handling](./Exceptions)
 - [Annotations](./Annotations)
 - [Permissions](./Permissions)
 - [Confirmations](./Confirmations)
