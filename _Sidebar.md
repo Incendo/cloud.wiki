@@ -19,6 +19,7 @@
 - [Permissions](./Permissions)
 - [Confirmations](./Confirmations)
 - [Help Generation](./Help-Generation)
+- [Execution Coordinators](./Coordinators)
 
 ## platforms
 - [Discord](./Platform-Discord)
