@@ -1,5 +1,32 @@
-cloud
--
+# cloud
 
+- [Wiki Home](./)
+
+## introduction
 - [Command execution pipeline](./Execution-Pipeline)
 - [Command parsing](./Command-Parsing)
+
+## argument types
+- [string](./Argument-String)
+- [byte/short/int/long](./Argument-Integer)
+- [float/double](./Argument-Float)
+- [enums](./Argument-Enum)
+
+## extra
+- [Annotations](./Annotations)
+- [Permissions](./Permissions)
+- [Confirmations](./Confirmations)
+- [Help Generation](./Help-Generation)
+
+## platforms
+- [Discord](./Platform-Discord)
+- [JLine](./Platform-JLine)
+
+### minecraft
+- [*Brigadier*](./Minecraft-Brigadier)
+- [*minecraft-extras*](./Minecraft-extras)
+- [Bukkit &amp; Paper](./Minecraft-Bukkit-Paper)
+- [Cloudburst](./Minecraft-Cloudburst)
+- [BungeeCord](./Minecraft-BungeeCord)
+- [Velocity](./Minecraft-Velocity)
+- [Sponge](./Minecraft-Sponge)
