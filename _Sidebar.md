@@ -15,6 +15,8 @@
 
 ## extra
 - [Exception Handling](./Exceptions)
+- [Command Proxies](./Proxies)
+- [Hidden Commands](./Hidden)
 - [Annotations](./Annotations)
 - [Permissions](./Permissions)
 - [Confirmations](./Confirmations)
