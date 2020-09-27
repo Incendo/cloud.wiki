@@ -11,6 +11,7 @@
 - [byte/short/int/long](./Argument-Integer)
 - [float/double](./Argument-Float)
 - [enums](./Argument-Enum)
+- [Compound Arguments](./Argument-Compound)
 - [*custom*](./Argument-Custom)
 
 ## extra
