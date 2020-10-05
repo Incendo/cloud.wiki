@@ -14,6 +14,7 @@
 - [enums](./Argument-Enum)
 - [Compound Arguments](./Argument-Compound)
 - [*custom*](./Argument-Custom)
+- [Flags](./Argument-Flags)
 
 ## extra
 - [Exception Handling](./Exceptions)
