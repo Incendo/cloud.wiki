@@ -5,6 +5,7 @@
 ## introduction
 - [Command execution pipeline](./Execution-Pipeline)
 - [Command parsing](./Command-Parsing)
+- [Getting started](./Getting-Started)
 
 ## argument types
 - [string](./Argument-String)
