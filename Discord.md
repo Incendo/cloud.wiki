@@ -3,7 +3,7 @@
 This directory hosts [Discord Bot API](https://discord.com) specific implementations of cloud.
 
 ## cloud-javacord
-[Javacord](https://github.com/Javacord/Javacord) mappings for cloud.
+[Javacord](https://github.com/Javacord/Javacord) mappings for cloud. You can read more about examples and details about the usage [here](./Discord-Javacord): 
 
 ### dependency
 **maven**:
