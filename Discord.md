@@ -28,4 +28,4 @@ Simply do:
 final JavacordCommandManager<YourSender> javacordCommandManager = new JavacordCommandManager<>(
   discordApi, yourExecutionCoordinator, forwardMapper, backwardsMapper, prefixMapper, permissionMapper);
 ```
-The `forwardMapper` is a function that maps your chosen sender type to our custom JavacordCommandSender, and the `backwardsMapper`does the opposite. In the case that you don't need a custom sender type, you can simply use `JavacordCommandSender` as the generic type and pass `Function.identity()` as the forward and backward mappers.
+The `forwardMapper` is a function that maps your chosen sender type to our custom [JavacordCommandSender](https://javadoc.commandframework.cloud/cloud/commandframework/javacord/sender/JavacordCommandSender.html), and the `backwardsMapper`does the opposite. In the case that you don't need a custom sender type, you can simply use `JavacordCommandSender` as the generic type and pass `Function.identity()` as the forward and backward mappers.
