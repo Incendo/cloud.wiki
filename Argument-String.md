@@ -1,3 +1,5 @@
+# String Arguments
+
 ## Types
 
 There are three different string argument types:
