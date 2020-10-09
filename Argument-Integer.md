@@ -20,7 +20,7 @@ Integer arguments can be constructed using:
 - `IntegerArgument.optional(name)`: Optional integer argument without a range
 - `IntegerArgument.optional(name, default)`: Optional integer argument without a range, with a default value
 
-Furthermore, an integer argument builder can be constructed using `Integerargument.newBuilder(name)`. This allows you to provide a custom suggestion generator, using `IntegerArgument.Builder#withSuggestionsProvider(BiFunction<CommandContext<C>, List<String>>)`, and set minimum and maximum values.
+Furthermore, an integer argument builder can be constructed using `IntegerArgument.newBuilder(name)`. This allows you to provide a custom suggestion generator, using `IntegerArgument.Builder#withSuggestionsProvider(BiFunction<CommandContext<C>, List<String>>)`, and set minimum and maximum values.
 
 ## Annotations
 
