@@ -12,6 +12,7 @@
 - [byte/short/int/long](./Argument-Integer)
 - [float/double](./Argument-Float)
 - [enums](./Argument-Enum)
+- [boolean](./Argument-Boolean)
 - [Compound Arguments](./Argument-Compound)
 - [*custom*](./Argument-Custom)
 - [Flags](./Argument-Flags)
