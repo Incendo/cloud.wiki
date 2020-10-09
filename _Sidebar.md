@@ -28,8 +28,10 @@
 - [Execution Coordinators](./Coordinators)
 
 ## platforms
-- [Discord](./Platform-Discord)
 - [JLine](./Platform-JLine)
+
+### [Discord](./Discord)
+- [Javacord](./Discord-Javacord)
 
 ### [Minecraft](./Minecraft)
 - [*Brigadier*](./Minecraft-Brigadier)
