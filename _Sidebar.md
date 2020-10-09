@@ -30,7 +30,7 @@
 - [Discord](./Platform-Discord)
 - [JLine](./Platform-JLine)
 
-### minecraft
+### [Minecraft](./Minecraft)
 - [*Brigadier*](./Minecraft-Brigadier)
 - [*minecraft-extras*](./Minecraft-extras)
 - [Bukkit &amp; Paper](./Minecraft-Bukkit-Paper)
