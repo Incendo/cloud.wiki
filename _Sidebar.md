@@ -13,9 +13,9 @@
 - [float/double](./Argument-Float)
 - [enums](./Argument-Enum)
 - [boolean](./Argument-Boolean)
-- [Compound Arguments](./Argument-Compound)
+- [compound arguments](./Argument-Compound)
 - [*custom*](./Argument-Custom)
-- [Flags](./Argument-Flags)
+- [flags](./Argument-Flags)
 
 ## extra
 - [Exception Handling](./Exceptions)
