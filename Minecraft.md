@@ -4,14 +4,14 @@ This directory hosts Minecraft specific implementations of cloud. Their features
 
 | Module | Platform | Minecraft Version | Brigadier Support?|
 |--|--|--|--|
-| `cloud-bukkit` | Bukkit, Spigot, Paper | 1.8+ | Via commodore for MC 1.13+ |
-| `cloud-paper` | Bukkit, Spigot, Paper | 1.8+ | Via Paper for MC 1.15+, Via commodore for MC 1.13+ |
-| `cloud-bungee` | BungeeCord | 1.8+ | No |
-| `cloud-velocity` | Velocity 1.1.0 | 1.7+ | Yes |
-| `cloud-cloudburst` | CloudBurst 1.0.0 | Bedrock 1.16.20+ | No |
+| [`cloud-bukkit`](#cloud-bukkit) | Bukkit, Spigot, Paper | 1.8+ | Via commodore for MC 1.13+ |
+| [`cloud-paper`](#cloud-paper) | Bukkit, Spigot, Paper | 1.8+ | Via commodore for MC 1.13+, Via Paper for MC 1.15+ |
+| [`cloud-bungee`](#cloud-bungee) | BungeeCord | 1.8+ | No |
+| [`cloud-velocity`](#cloud-velocity) | Velocity 1.1.0 | 1.7+ | Yes |
+| [`cloud-cloudburst`](#cloud-coudburst) | CloudBurst 1.0.0 | Bedrock 1.16.20+ | No |
 
 
-There is also a `cloud-minecraft-extras` module that contains a few extra minecraft related features
+There is also an optional [`cloud-minecraft-extras`](../minecraft-extras) module which contains some additional features for the minecraft platforms such as help menu generation, and prebuilt exception handlers using the Kyori [adventure](https://github.com/KyoriPowered/adventure) user interface library.
 
 ## cloud-bukkit
 Bukkit mappings for cloud. If `commodore` is present on the classpath and the server is running at least version 1.13+, Brigadier mappings will be available.
@@ -22,14 +22,14 @@ Bukkit mappings for cloud. If `commodore` is present on the classpath and the se
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-bukkit</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-bukkit:1.0.0-SNAPSHOT'
+    implementation 'cloud.commandframework:cloud-bukkit:1.0.1'
 }
 ```
 
@@ -74,6 +74,8 @@ The mappings will then be created and registered automatically whenever a new co
 
 You can check whether or not the running server supports Brigadier, by using `bukkitCommandManager.queryCapability(...)`.
 
+When shading Commodore into your plugin, remember to relocate it's classes.
+
 ## cloud-paper
 
 An example plugin using the `cloud-paper` API can be found [here](https://github.com/Sauilitired/cloud/tree/master/examples/example-bukkit).
@@ -86,14 +88,14 @@ An example plugin using the `cloud-paper` API can be found [here](https://github
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-paper</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-paper:1.0.0-SNAPSHOT'
+    implementation 'cloud.commandframework:cloud-paper:1.0.1'
 }
 ```
 
@@ -109,14 +111,14 @@ BungeeCord mappings for cloud.
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-bungee</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-bungee:1.0.0-SNAPSHOT'
+    implementation 'cloud.commandframework:cloud-bungee:1.0.1'
 }
 ```
 
@@ -138,14 +140,14 @@ cloud mappings for Velocity 1.1.0-SNAPSHOT.
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-velocity</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-velocity:1.0.0-SNAPSHOT'
+    implementation 'cloud.commandframework:cloud-velocity:1.0.1'
 }
 ```
 
@@ -166,14 +168,14 @@ cloud mappings for CloudBurst 1.0.0-SNAPSHOT.
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-cloudburst</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-velocity:1.0.0-SNAPSHOT'
+    implementation 'cloud.commandframework:cloud-velocity:1.0.1'
 }
 ```
 
