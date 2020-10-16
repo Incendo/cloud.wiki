@@ -11,7 +11,7 @@ This directory hosts Minecraft specific implementations of cloud. Their features
 | [`cloud-cloudburst`](#cloud-coudburst) | CloudBurst 1.0.0 | Bedrock 1.16.20+ | No |
 
 
-There is also an optional [`cloud-minecraft-extras`](../minecraft-extras) module which contains some additional features for the minecraft platforms such as help menu generation, and prebuilt exception handlers using the Kyori [adventure](https://github.com/KyoriPowered/adventure) user interface library.
+There is also an optional [`cloud-minecraft-extras`](https://github.com/Incendo/cloud/wiki/Minecraft-extras) module which contains some additional features for the minecraft platforms such as help menu generation, and prebuilt exception handlers using the Kyori [adventure](https://github.com/KyoriPowered/adventure) user interface library.
 
 ## cloud-bukkit
 Bukkit mappings for cloud. If `commodore` is present on the classpath and the server is running at least version 1.13+, Brigadier mappings will be available.
