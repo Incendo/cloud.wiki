@@ -32,7 +32,9 @@ and to query help and display the results to a user, use the `MinecraftHelp#quer
 manager.command(
     manager.commandBuilder("myplugin")
         .literal("help")
-        .argument(StringArgument.greedy("query"))
+        .argument(StringArgument.<CommandSender>newBuilder("query")
+                                .greedy()
+                                .asOptional())
         .handler(context -> {
             minecraftHelp.queryCommands(context.getOrDefault("query", ""), context.getSender());
         })
