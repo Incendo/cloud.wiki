@@ -32,6 +32,7 @@
 
 ### [Discord](https://wiki.commandframework.cloud/Discord)
 - [Javacord](https://wiki.commandframework.cloud/Discord-Javacord)
+- [JDA](https://wiki.commandframework.cloud/Discord-JDA)
 
 ### [Minecraft](https://wiki.commandframework.cloud/Minecraft)
 - [*Brigadier*](https://wiki.commandframework.cloud/Minecraft-Brigadier)
