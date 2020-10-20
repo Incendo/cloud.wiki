@@ -1,6 +1,6 @@
 # cloud
 
-- [Wiki Home](./)
+- [Wiki Home](https://wiki.commandframework.cloud/Start)
 
 ## introduction
 - [Command execution pipeline](https://wiki.commandframework.cloud/Execution-Pipeline)
