@@ -1,6 +1,6 @@
 In general it up to each platform manager to handle command exceptions. Command exceptions are thrown whenever a command cannot be executed normally. This can be for several different reasons, such as:
 - The command sender does not have the required permission to use the command ([NoPermissionException](https://javadoc.commandframework.cloud/cloud/commandframework/exceptions/NoPermissionException.html))
-- The command sender is of the wrong type ([InvalidCommandSenderException](https://javadoc.commandframework.cloud/cloud/commandframework/exceptions/InvalidCommandSenderException.html)
+- The command sender is of the wrong type ([InvalidCommandSenderException](https://javadoc.commandframework.cloud/cloud/commandframework/exceptions/InvalidCommandSenderException.html))
 - The requested command does not exists ([NoSuchCommandException](https://javadoc.commandframework.cloud/cloud/commandframework/exceptions/NoSuchCommandException.html))
 - The provided command input is invalid ([InvalidSyntaxException](https://javadoc.commandframework.cloud/cloud/commandframework/exceptions/InvalidSyntaxException.html))
 - The input provided to a command argument cannot be parsed ([ArgumentParseException](https://javadoc.commandframework.cloud/cloud/commandframework/exceptions/ArgumentParseException.html#%3Cinit%3E(java.lang.Throwable,java.lang.Object,java.util.List)))
