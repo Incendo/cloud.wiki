@@ -11,14 +11,14 @@ This directory hosts [Discord Bot API](https://discord.com) specific implementat
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-javacord</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-javacord:1.0.0-SNAPSHOT'
+    implementation 'cloud.commandframework:cloud-javacord:1.1.0'
 }
 ```
 
