@@ -22,14 +22,14 @@ Bukkit mappings for cloud. If `commodore` is present on the classpath and the se
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-bukkit</artifactId>
-    <version>1.0.1</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-bukkit:1.0.1'
+    implementation 'cloud.commandframework:cloud-bukkit:1.2.0'
 }
 ```
 
@@ -88,14 +88,14 @@ An example plugin using the `cloud-paper` API can be found [here](https://github
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-paper</artifactId>
-    <version>1.0.1</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-paper:1.0.1'
+    implementation 'cloud.commandframework:cloud-paper:1.2.0'
 }
 ```
 
@@ -111,14 +111,14 @@ BungeeCord mappings for cloud.
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-bungee</artifactId>
-    <version>1.0.1</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-bungee:1.0.1'
+    implementation 'cloud.commandframework:cloud-bungee:1.2.0'
 }
 ```
 
@@ -132,7 +132,7 @@ The `forwardMapper` is a function that maps your chosen sender type to Bungee's 
 
 ## cloud-velocity
 
-cloud mappings for Velocity 1.1.0-SNAPSHOT.
+cloud mappings for Velocity 1.1.0.
 
 ### dependency
 **maven**:
@@ -140,14 +140,14 @@ cloud mappings for Velocity 1.1.0-SNAPSHOT.
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-velocity</artifactId>
-    <version>1.0.1</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-velocity:1.0.1'
+    implementation 'cloud.commandframework:cloud-velocity:1.2.0'
 }
 ```
 
@@ -168,14 +168,14 @@ cloud mappings for CloudBurst 1.0.0-SNAPSHOT.
 <dependency>
     <groupId>cloud.commandframework</groupId>
     <artifactId>cloud-cloudburst</artifactId>
-    <version>1.0.1</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 
 **gradle**:
 ```groovy
 dependencies {
-    implementation 'cloud.commandframework:cloud-velocity:1.0.1'
+    implementation 'cloud.commandframework:cloud-velocity:1.2.0'
 }
 ```
 
