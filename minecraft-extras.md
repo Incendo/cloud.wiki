@@ -12,6 +12,7 @@ new MinecraftExceptionHandler<CommandSender>()
     .withInvalidSenderHandler()
     .withInvalidSyntaxHandler()
     .withNoPermissionHandler()
+    .withCommandExecutionHandler()
     .withDecorator(message -> myPrefixComponent.append(Component.space()).append(message))
     .apply(commandManager, bukkitAudiences::sender); // bukkitAudiences::sender is simply a method mapping my CommandSender to an Audience
 ```
