@@ -2,5 +2,5 @@
 
 ### Links
 
-- [Discord](https://discord.gg/KxkjDVg)
+- [Discord](https://discord.gg/aykZu32)
 - [JavaDoc](https://javadoc.commandframework.cloud)
