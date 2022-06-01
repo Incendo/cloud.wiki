@@ -1,4 +1,4 @@
-# NEW DOC LOCATION AT https://docs.commandframework.cloud
+# NEW DOC LOCATION AT http://docs.commandframework.cloud
 
 ### Links
 
