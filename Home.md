@@ -1,4 +1,4 @@
-# NEW DOC LOCATION AT https://incendo.github.io/cloud/
+# NEW DOC LOCATION AT https://github.com/Incendo/cloud/blob/master/docs/README.adoc
 
 ### Links
 
