@@ -1,4 +1,4 @@
-# NEW DOC LOCATION AT https://github.com/Incendo/cloud/blob/master/docs/README.adoc
+# NEW DOC LOCATION AT https://docs.commandframework.cloud
 
 ### Links
 
