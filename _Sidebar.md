@@ -1,3 +1,3 @@
 # cloud
 
-- NEW DOCS AT https://incendo.github.io/cloud/
+- NEW DOCS AT https://github.com/Incendo/cloud/blob/master/docs/README.adoc
